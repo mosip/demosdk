@@ -10,7 +10,7 @@
 	  - Parent: org.springframework.boot:spring-boot-starter-parent 4.1.1 (dependency + plugin management).
 	  - Java 21.
 	  - NO kernel-bom. kernel-core is pinned directly via ${kernel.core.version}.
-	  - kernel-core 1.4.1 already contains the demographics SPI (IDemoApi / IDemoNormalizer)
+	  - kernel-core 1.4.0 already contains the demographics SPI (IDemoApi / IDemoNormalizer)
 	    and the MOSIP logger (Logfactory), so kernel-demographics-api and kernel-logger-logback
 	    are NOT declared.
 	  - Library JAR only: spring-boot:repackage is never bound (no main class).
@@ -38,7 +38,7 @@
 
 	<groupId>io.mosip.demosdk</groupId>
 	<artifactId>demosdk</artifactId>
-	<version>1.4.1-SNAPSHOT</version>
+	<version>1.4.0-SNAPSHOT</version>
 	<packaging>jar</packaging>
 	<name>demosdk</name>
 	<description>
@@ -47,7 +47,7 @@
 		BeiderMorse + Soundex matching, scored 0–100) and IDemoNormalizer
 		(property-driven regex normalization of names and addresses per language).
 		Pure library JAR — Spring Boot 4.1.1 parent, Java 21, no kernel-bom.
-		Depends on commons kernel-core 1.4.1-SNAPSHOT.
+		Depends on commons kernel-core.
 	</description>
 	<url>https://github.com/mosip/demosdk</url>
 
@@ -94,7 +94,7 @@
 
 		<!-- ── MOSIP (external — no kernel-bom) ─────────────────────────────── -->
 		<!-- commons/kernel/kernel-core must be installed locally (or resolvable from Central snapshots). -->
-		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
+		<kernel.core.version>1.4.0-SNAPSHOT</kernel.core.version>
 	</properties>
 
 	<dependencyManagement>
@@ -454,7 +454,7 @@
 	</profiles>
 
 	<repositories>
-		<!-- Central snapshots: resolves MOSIP 1.4.1-SNAPSHOT artifacts not installed locally. -->
+		<!-- Central snapshots: resolves MOSIP 1.4.0-SNAPSHOT artifacts not installed locally. -->
 		<repository>
 			<id>ossrh</id>
 			<name>Central Snapshots</name>
